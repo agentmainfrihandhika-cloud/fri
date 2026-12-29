@@ -8,9 +8,9 @@ Fri bisa disuruh-suruh, mengingatkanmu, menimbang folder, mengintip siapa yang m
 
 ![Sepuluh suasana hati Fri: santai, senang, jahil, kaget, mengangkat folder, ngebut, kenyang, mikir, tidur, dan digendong](docs/suasana.png)
 
-**English:** Fri is a little desktop companion for Windows. It speaks Indonesian, English, and Japanese: right-click it > **Bahasa / Language / 言語**.
+**English:** Fri is a little desktop companion for Windows. It speaks Indonesian, English, and Japanese: right-click it > **Pengaturan** (the gear) > **Bahasa / Language / 言語**.
 
-**日本語：** Friは、Windowsのデスクトップで暮らす小さな相棒です。インドネシア語、英語、日本語に対応：右クリック > **Bahasa / Language / 言語**。
+**日本語：** Friは、Windowsのデスクトップで暮らす小さな相棒です。インドネシア語、英語、日本語に対応：右クリック > **Pengaturan**（歯車）> **Bahasa / Language / 言語**。
 
 ## Yang bisa Fri lakukan
 
@@ -24,7 +24,7 @@ Fri bisa disuruh-suruh, mengingatkanmu, menimbang folder, mengintip siapa yang m
 - **Memakai aplikasimu.** "Bikin halaman HTML lalu taruh di Notepad", "buatkan surat izin di Word", "bikin tabel belanja di tempat kursorku", "isi tabel yang paling atas", "bikin tabel belanja di Excel", "hitung 12 kali 8 di kalkulator". Fri membuka aplikasinya, melihat jendelanya, lalu menulis, mengeklik, dan menekan tombol selangkah demi selangkah. Butuh otak AI, kecuali untuk memindahkan yang sudah ada di obrolan, misalnya "masukkan kode itu ke Notepad". Aplikasi yang isinya tidak berupa tulisan, seperti gim dan kanvas gambar, belum bisa.
 - **Mengingat penggunanya.** Bilang "ingat kalau aku kerja di Chrome" atau "ingat kalau aku tidak suka pedas", dan Fri memakainya di obrolan berikutnya. Semua ingatannya bisa dilihat, dibetulkan, dan dihapus di jendela **Ingatan**.
 - **Mengenali nama.** Kalau Fri salah dengar sebuah nama, ketik "ingat nama NASA" di jendela ngobrol. Setelah itu ia lebih mudah mengenalinya.
-- **Berbahasa Indonesia, Inggris, dan Jepang.** Pilih di awal panduan atau lewat klik kanan > **Bahasa / Language / 言語**. Jendela, ucapan, suara, perintah, dan pengingatnya ikut berganti. Fri menyala ulang sebentar saat bahasanya diganti.
+- **Berbahasa Indonesia, Inggris, dan Jepang.** Pilih di awal panduan atau lewat klik kanan > **Pengaturan** > **Bahasa / Language / 言語**. Jendela, ucapan, suara, perintah, dan pengingatnya ikut berganti. Fri menyala ulang sebentar saat bahasanya diganti.
 - **Menjawab dengan suara.** Ada tujuh suara yang dibuat di PC-mu sendiri, dan nada serta temponya bisa diatur. Kamu yang menentukan kapan ia bersuara. Diunduh terpisah (146 MB) kalau kamu mau, atau pakai suara Andika bawaan Windows yang jauh lebih ringan.
 - **Mengingatkan.** Tulis kalimat biasa seperti "20 menit lagi angkat jemuran" atau "tiap hari jam 7 malam minum obat". Fri menyebut waktu yang ia tangkap sebelum disimpan, lalu mengingatkan sampai kamu jawab. Bunyinya bisa dipilih: buatan Fri, alarm Windows, atau file audiomu sendiri.
 - **Menemani fokus.** Pilih 25 dan 5 menit, 50 dan 10 menit, atau atur sendiri. Fri ikut kerja di laptop kecilnya tanpa menyela, dan sisa waktunya terlihat di atas kepalanya atau di notch. Bilang "temani fokus 25 menit", "jeda dulu", "sisa berapa menit", atau "tambah 5 menit". Setelah empat sesi, istirahatnya lebih panjang. Jumlah sesi tiap hari dicatat, tanpa target dan tanpa omelan.
@@ -67,7 +67,7 @@ Fri bisa disuruh-suruh, mengingatkanmu, menimbang folder, mengintip siapa yang m
 | Ngobrol, dan suruhan rumit yang butuh AI | 14 hari | Ya |
 | Bikin karakter sendiri, pakai AI atau dari gambarmu | 14 hari | Ya |
 
-Masa coba dihitung sejak pertama kali kamu memakai salah satunya, bukan dari saat Fri dipasang. Karakter yang sudah kamu buat tetap bisa dipakai setelah masa coba habis. Sesudah itu, [dukung Fri](https://fri.frihandhika.com/kasir/beli/) dengan Rp10.000, **cukup sekali untuk 3 PC**. Kodenya dikirim ke emailmu; masukkan lewat klik kanan Fri > **Aku punya kode**. Akun atau kunci AI-nya tetap memakai milikmu sendiri, dan biayanya, kalau ada, dibayar ke penyedianya.
+Masa coba dihitung sejak pertama kali kamu memakai salah satunya, bukan dari saat Fri dipasang. Karakter yang sudah kamu buat tetap bisa dipakai setelah masa coba habis. Sesudah itu, [dukung Fri](https://fri.frihandhika.com/kasir/beli/) dengan Rp10.000, **cukup sekali untuk 3 PC**. Kodenya dikirim ke emailmu; masukkan lewat klik kanan Fri > **Dukung Fri**. Akun atau kunci AI-nya tetap memakai milikmu sendiri, dan biayanya, kalau ada, dibayar ke penyedianya.
 
 ## Cara memasang
 
