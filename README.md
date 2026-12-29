@@ -62,11 +62,12 @@ Fri bisa disuruh-suruh, mengingatkanmu, menimbang folder, mengintip siapa yang m
 | | Gratis | Akses penuh |
 | --- | --- | --- |
 | Timbang folder, pantau internet, pengingat, temani fokus | Ya | Ya |
-| Semua karakter bawaan, karakter buatanmu, ikut mouse, album stiker | Ya | Ya |
+| Semua karakter bawaan, karakter `.fri` dari teman, ikut mouse, album stiker | Ya | Ya |
 | Perintah sederhana seperti "ganti tema gelap", lewat ketikan atau suara | Ya | Ya |
 | Ngobrol, dan suruhan rumit yang butuh AI | 14 hari | Ya |
+| Bikin karakter sendiri, pakai AI atau dari gambarmu | 14 hari | Ya |
 
-Masa coba dihitung dari jawaban AI pertama, bukan dari saat Fri dipasang. Sesudah itu, [dukung Fri](https://fri.frihandhika.com/kasir/beli/) dengan Rp10.000, **sekali bayar untuk 3 PC**. Kodenya dikirim ke emailmu; masukkan lewat klik kanan Fri > **Aku punya kode**. Akun atau kunci AI-nya tetap memakai milikmu sendiri, dan biayanya, kalau ada, dibayar ke penyedianya.
+Masa coba dihitung sejak pertama kali kamu memakai salah satunya, bukan dari saat Fri dipasang. Karakter yang sudah kamu buat tetap bisa dipakai setelah masa coba habis. Sesudah itu, [dukung Fri](https://fri.frihandhika.com/kasir/beli/) dengan Rp10.000, **cukup sekali untuk 3 PC**. Kodenya dikirim ke emailmu; masukkan lewat klik kanan Fri > **Aku punya kode**. Akun atau kunci AI-nya tetap memakai milikmu sendiri, dan biayanya, kalau ada, dibayar ke penyedianya.
 
 ## Cara memasang
 
@@ -94,8 +95,8 @@ Tidak perlu hak administrator. Untuk menghapus, buka **Settings > Apps > Fri > U
 ## Privasi
 
 - Fri tidak mengumpulkan data pemakaian, dan obrolanmu tidak pernah lewat server kami.
-- Fri menghubungi fri.frihandhika.com hanya saat kamu memasukkan atau melepas kode akses penuh. Yang dikirim adalah kodenya dan sidik PC ini (sandi satu arah dari nomor pemasangan Windows), supaya batas 3 PC bisa dihitung. Nomor aslinya, nama PC, dan nama penggunamu tidak dikirim. Sesudah itu kodenya diperiksa di PC-mu sendiri, tanpa internet.
-- Kalau kamu membeli kode, email dan nomor pesananmu disimpan untuk mengirim kodenya. Pembayarannya ditangani Lynk.id.
+- Fri menghubungi fri.frihandhika.com hanya saat masa coba akses penuh dimulai, dan saat kamu memasukkan atau melepas kode. Yang dikirim adalah sidik PC ini (sandi satu arah dari nomor pemasangan Windows), dan kodenya kalau ada, supaya masa coba tidak terulang dan batas 3 PC bisa dihitung. Catatan masa coba tetap ada di sana walau Fri dihapus. Nomor aslinya, nama PC, dan nama penggunamu tidak dikirim. Sesudah itu kodenya diperiksa di PC-mu sendiri, tanpa internet.
+- Kalau kamu mendukung Fri, email dan nomor pesananmu disimpan untuk mengirim kodenya. Pembayarannya ditangani Lynk.id.
 - Sekali sehari Fri bertanya ke GitHub apakah ada versi baru. Tidak ada data tentangmu yang dikirim, dan ini bisa dimatikan: klik kanan Fri > **Pengaturan** > **Kabari kalau ada versi baru**.
 - Kunci API dan login disimpan di PC-mu, terenkripsi oleh Windows untuk akunmu saja.
 - Pengingat disimpan di PC-mu saja. Kalau kamu membuatnya lewat obrolan, isinya ikut terkirim ke AI yang kamu pilih sebagai bagian dari obrolan.
@@ -136,7 +137,7 @@ Klik kanan Fri > **Karakter** > **Bikin karakter pakai AI**, atau bilang "bikin 
 
 ![Lemari karakter dengan enam ekspresi](docs/lemari.png)
 
-Klik kanan Fri > **Karakter** > **Ganti karakter** > **Dari gambar**. Satu gambar sudah cukup. Dengan enam gambar (`santai`, `kedip`, `bicara`, `berpikir`, `senang`, `tidur`), karaktermu bisa berkedip dan bicara. Prompt untuk AI gambar, template, dan contoh lengkapnya ada di tombol **Cara bikin**.
+Klik kanan Fri > **Karakter** > **Ganti karakter** > **Dari gambar**. Satu gambar sudah cukup. Dengan enam gambar (`santai`, `kedip`, `bicara`, `berpikir`, `senang`, `tidur`), karaktermu bisa berkedip dan bicara. Di bagian **Gerakan** ada 24 pose lagi yang boleh diisi, misalnya digendong, memukul, dan berlari; yang kosong digerakkan dari gambar ekspresinya. Prompt untuk AI gambar, template, dan contoh lengkapnya ada di tombol **Cara bikin**.
 
 Karakter bisa dibagikan sebagai satu file `.fri`. Bagikan hanya gambar buatanmu sendiri atau yang memang boleh dibagikan.
 
